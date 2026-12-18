@@ -1,0 +1,6 @@
+{
+  "name": "Sona Associates — West Delhi Real Estate Consultants",
+  "description": "Trusted real estate consultancy in Krishna Park Extension & Tilak Nagar, West Delhi. Personalised guidance for buying, selling, and renting residential properties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
